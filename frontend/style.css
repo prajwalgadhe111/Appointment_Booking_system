@@ -1,0 +1,307 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+body{
+  min-height:100vh;
+  background:#f2f5fb;
+  color:#111;
+}
+
+/* background */
+.bg{
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 10% 10%, #dbe9ff 0%, transparent 40%),
+    radial-gradient(circle at 90% 20%, #e6ffe9 0%, transparent 40%),
+    radial-gradient(circle at 30% 90%, #ffe7f5 0%, transparent 45%),
+    linear-gradient(#f2f5fb, #f2f5fb);
+  z-index:-1;
+}
+
+/* topbar */
+.topbar{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 30px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  background:#1f6feb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:18px;
+  font-weight:700;
+  box-shadow:0 10px 20px rgba(0,0,0,0.10);
+}
+
+.brandName{
+  font-size:18px;
+  font-weight:800;
+}
+
+.brandSub{
+  font-size:12px;
+  opacity:0.65;
+}
+
+.navBtns{
+  display:flex;
+  gap:10px;
+}
+
+/* main */
+.main{
+  width:100%;
+  max-width:1050px;
+  margin:0 auto;
+  padding:10px 18px 60px;
+}
+
+.heroCard{
+  background:white;
+  border-radius:22px;
+  padding:24px;
+  box-shadow:0 18px 35px rgba(0,0,0,0.10);
+  margin-bottom:18px;
+}
+
+.heroCard h1{
+  font-size:28px;
+  margin-bottom:6px;
+}
+
+.heroCard p{
+  opacity:0.75;
+  line-height:1.4;
+}
+
+.statusRow{
+  margin-top:12px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.badge{
+  padding:7px 12px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:13px;
+  background:#ffeaea;
+  color:#b30000;
+}
+
+.small{
+  font-size:13px;
+  opacity:0.75;
+}
+
+/* grid */
+.grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:18px;
+}
+
+.card{
+  background:white;
+  border-radius:22px;
+  padding:22px;
+  box-shadow:0 18px 35px rgba(0,0,0,0.10);
+}
+
+.card h2{
+  font-size:20px;
+  margin-bottom:14px;
+}
+
+/* fields */
+.field{
+  margin-bottom:12px;
+}
+
+label{
+  display:block;
+  font-size:13px;
+  font-weight:700;
+  opacity:0.75;
+  margin-bottom:6px;
+}
+
+input{
+  width:100%;
+  padding:12px 14px;
+  border-radius:14px;
+  border:1px solid #e6e6e6;
+  outline:none;
+  font-size:14px;
+  background:#fafafa;
+}
+
+input:focus{
+  border:1px solid #1f6feb;
+  background:white;
+}
+
+/* buttons */
+.btn{
+  border:none;
+  outline:none;
+  padding:12px 16px;
+  border-radius:14px;
+  cursor:pointer;
+  font-weight:800;
+  font-size:14px;
+  transition:0.2s;
+}
+
+.btn.primary{
+  background:#1f6feb;
+  color:white;
+}
+
+.btn.primary:hover{
+  transform:translateY(-1px);
+}
+
+.btn.green{
+  background:linear-gradient(135deg, #2dbb55, #159a3c);
+  color:white;
+  box-shadow:0 12px 22px rgba(22,150,60,0.25);
+}
+
+.btn.green:hover{
+  transform:translateY(-1px);
+}
+
+.btn.ghost{
+  background:transparent;
+  border:1px solid #dcdcdc;
+}
+
+.btn.danger{
+  background:#ff3b3b;
+  color:white;
+}
+
+.w100{
+  width:100%;
+}
+
+.row{
+  display:flex;
+  gap:10px;
+  margin-bottom:12px;
+}
+
+/* list */
+.list{
+  list-style:none;
+  margin-top:8px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.list li{
+  padding:12px 14px;
+  border-radius:16px;
+  border:1px solid #efefef;
+  background:#fcfcff;
+  font-size:14px;
+  line-height:1.4;
+}
+
+.msg{
+  margin-top:10px;
+  font-size:14px;
+  font-weight:700;
+  opacity:0.85;
+}
+
+/* modal */
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.35);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  z-index:99;
+}
+
+.modalCard{
+  width:100%;
+  max-width:420px;
+  background:white;
+  border-radius:24px;
+  padding:22px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.25);
+}
+
+.modalHeader{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:6px;
+}
+
+.modalHeader h2{
+  font-size:24px;
+}
+
+.subtitle{
+  opacity:0.70;
+  margin-bottom:16px;
+}
+
+.xBtn{
+  border:none;
+  background:transparent;
+  font-size:20px;
+  cursor:pointer;
+  opacity:0.6;
+}
+
+.xBtn:hover{
+  opacity:1;
+}
+
+.switchText{
+  text-align:center;
+  margin-top:14px;
+  font-size:14px;
+  opacity:0.75;
+}
+
+.switchText span{
+  color:#1f6feb;
+  font-weight:900;
+  cursor:pointer;
+}
+
+/* responsive */
+@media (max-width: 900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
